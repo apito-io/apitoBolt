@@ -25,3 +25,6 @@ bin/
 
 # env files tracked for single-dev monorepo setup (do not re-ignore .env / .env.local)
 .env.*.local
+
+.memory/
+.knowledge/
